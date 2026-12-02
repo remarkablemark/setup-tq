@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.26](https://github.com/remarkablemark/setup-tq/compare/v1.0.25...v1.0.26) (2026-12-02)
+
+
+### Build System
+
+* **deps:** bump cargo-bins/cargo-binstall from 1.28.0 to 1.29.0 ([#58](https://github.com/remarkablemark/setup-tq/issues/58)) ([723ae61](https://github.com/remarkablemark/setup-tq/commit/723ae61040be105e8d1e1a959ae3ae9b33f64927))
+
 ## [1.0.25](https://github.com/remarkablemark/setup-tq/compare/v1.0.24...v1.0.25) (2026-11-25)
 
 
